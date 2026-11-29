@@ -1,5 +1,5 @@
 context:
-  version: "0.1.10"
+  version: "0.1.11"
 
 package:
   name: flowgraph
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/flowgraph/flowgraph-${{ version }}.tar.gz
-  sha256: b925ee08c44f1b43077a21ce27f92fd05228fc6299cab8463b73d6b6559b1f97
+  sha256: 2da43106da90fe4571aa0d5b8c5463493b9bc353f8bbada7c37822f4608cebef
 
 build:
   noarch: python
